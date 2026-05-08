@@ -122,7 +122,7 @@ export default function EpisodeGenerator() {
             >
               {/* Header */}
               <div className="text-center mb-8">
-                <img src="/character.png" alt="" className="w-20 h-20 object-contain mx-auto mb-4" />
+                <img src="/youyou_webtoon00.jpeg" alt="" className="w-20 h-20 object-contain mx-auto mb-4" />
                 <h1 className="font-display font-semibold text-brown text-3xl tracking-tight mb-2">
                   4컷 만화 생성하기
                 </h1>

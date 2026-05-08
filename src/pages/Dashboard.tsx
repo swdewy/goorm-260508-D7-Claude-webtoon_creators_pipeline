@@ -55,7 +55,7 @@ export default function Dashboard() {
         >
           {/* Character */}
           <motion.img
-            src="/character.png"
+            src="/youyou_webtoon00.jpeg"
             alt="YouYou Nomad"
             animate={{ y: [0, -14, 0] }}
             transition={{ duration: 3, repeat: Infinity, ease: 'easeInOut' }}
@@ -219,7 +219,7 @@ export default function Dashboard() {
                   className="bg-cream-light rounded-2xl p-5 border border-cream-dark cursor-pointer hover:border-rose-dust/40 hover:shadow-card transition-all"
                 >
                   <div className="flex items-start gap-3">
-                    <img src="/character.png" alt="" className="w-10 h-10 object-contain flex-shrink-0" />
+                    <img src="/youyou_webtoon00.jpeg" alt="" className="w-10 h-10 object-contain flex-shrink-0" />
                     <div className="flex-1 min-w-0">
                       <p className="font-semibold text-brown text-sm truncate">{ep.topic}</p>
                       <p className="text-brown-muted text-xs mt-0.5">{ep.panels.length}컷 생성됨</p>
@@ -248,7 +248,7 @@ export default function Dashboard() {
           viewport={{ once: true }}
         >
           <img
-            src="/character.png"
+            src="/youyou_webtoon00.jpeg"
             alt="YouYou Nomad"
             className="w-24 h-24 object-contain mx-auto mb-6 opacity-90"
           />
@@ -272,7 +272,7 @@ export default function Dashboard() {
       <footer className="bg-cream-dark py-10 px-6">
         <div className="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-2">
-            <img src="/character.png" alt="" className="w-6 h-6 object-contain" />
+            <img src="/youyou_webtoon00.jpeg" alt="" className="w-6 h-6 object-contain" />
             <span className="text-brown-light text-sm font-medium">YouYou Nomad Studio</span>
           </div>
           <p className="text-brown-faint text-xs">

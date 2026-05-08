@@ -25,7 +25,7 @@ export default function ShortsStudio() {
           animate={{ y: [0, -10, 0] }}
           transition={{ duration: 2.5, repeat: Infinity }}
         >
-          <img src="/character.png" alt="" className="w-32 h-32 object-contain mx-auto mb-6 opacity-70" />
+          <img src="/youyou_webtoon00.jpeg" alt="" className="w-32 h-32 object-contain mx-auto mb-6 opacity-70" />
         </motion.div>
         <h1 className="font-display font-semibold text-brown text-2xl tracking-tight mb-3">
           아직 생성된 쇼츠가 없어요
@@ -78,7 +78,7 @@ export default function ShortsStudio() {
                   }`}
                 >
                   <div className="flex items-start gap-2">
-                    <img src="/character.png" alt="" className="w-8 h-8 object-contain flex-shrink-0" />
+                    <img src="/youyou_webtoon00.jpeg" alt="" className="w-8 h-8 object-contain flex-shrink-0" />
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-medium text-brown truncate">{ep.topic}</p>
                       <p className="text-xs text-brown-muted mt-0.5">

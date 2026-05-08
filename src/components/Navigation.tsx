@@ -14,7 +14,7 @@ export default function Navigation() {
     <nav className="fixed top-0 left-0 right-0 z-40 h-11 bg-brown/95 backdrop-blur-md flex items-center px-6">
       {/* Logo */}
       <Link to="/" className="flex items-center gap-2 mr-auto">
-        <img src="/character.png" alt="" className="w-6 h-6 object-contain" />
+        <img src="/youyou_webtoon00.jpeg" alt="" className="w-6 h-6 object-contain" />
         <span className="text-white text-xs font-medium tracking-tight hidden sm:block">
           YouYou Nomad Studio
         </span>

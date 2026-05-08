@@ -30,7 +30,7 @@ export default function LoadingScreen({ step }: Props) {
         className="mb-8"
       >
         <img
-          src="/character.png"
+          src="/youyou_webtoon00.jpeg"
           alt="YouYou Nomad"
           className="w-44 h-44 object-contain drop-shadow-xl"
         />
